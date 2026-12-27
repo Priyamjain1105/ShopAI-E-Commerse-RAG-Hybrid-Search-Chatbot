@@ -1,5 +1,6 @@
 # ShopAI — Smart Product Finder (Hybrid RAG E-Commerce Assistant)
-<img width="1152"  alt="Untitled design (9) (3)" src="https://github.com/user-attachments/assets/841de49d-547f-42b9-848b-80675540f33b" />
+<img width="1000" alt="Untitled design (10) (1)" src="https://github.com/user-attachments/assets/93a48947-8eb2-4928-afa3-1a66abe4aff9" />
+
 
 
 
