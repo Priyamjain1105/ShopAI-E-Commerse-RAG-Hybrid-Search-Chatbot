@@ -11,3 +11,4 @@ pymupdf
 tiktoken
 langchain_ollama 
 faiss-cpu
+sentence_transformers
