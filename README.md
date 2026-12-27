@@ -14,6 +14,32 @@ A modular Flask web application that pairs **hybrid retrieval (BM25 + Dense FAIS
 * **Grounded Assistant Responses**: Generates Markdown-formatted recommendations with raw `.md` toggle, one-click copy, warning callouts for catalog gaps, and inline photo spotlight cards for products referenced in the answer.
 * **API-Driven Product Images**: Resolves real-time photos via the Unsplash API using parallel `ThreadPoolExecutor` lookups and in-memory caching (no image URLs required in the product database), with gradient/initial fallbacks, shimmer skeletons, and a click-to-zoom lightbox.
 * **Deployment Ready**: Structured as a modular Flask app with `vercel.json` configuration for serverless deployment.
+  
+---
+
+<table>
+  <thead>
+    <tr>
+      <th>View</th>
+      <th>Preview</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Search &amp; Assistant Recommendations</strong></td>
+      <td><img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/57bbaaef-29ef-4529-8745-8d8564eb0dbf" /></td>
+    </tr>
+    <tr>
+      <td><strong>Matched Products Grid &amp; Scores</strong></td>
+      <td><img width="1206" height="1012" alt="Matched Products Grid" src="https://github.com/user-attachments/assets/1d45a200-43e9-4b14-a567-579c24ce937c" /></td>
+    </tr>
+    <tr>
+      <td><strong>Image Lightbox</strong></td>
+      <td><img width="1200" height="877" alt="image" src="https://github.com/user-attachments/assets/ebd2514a-ba0f-46d3-8a9a-51a56fbf4d88" />
+</td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
